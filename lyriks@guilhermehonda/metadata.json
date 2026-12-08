@@ -1,0 +1,8 @@
+{
+  "uuid": "lyriks@guilhermehonda",
+  "name": "Lyriks",
+  "description": "Mostra no topo da tela um recorte ao vivo da tela de letras do Spotify, mesmo com o Spotify \"minimizado\".",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.lyriks",
+  "version-name": "0.1"
+}

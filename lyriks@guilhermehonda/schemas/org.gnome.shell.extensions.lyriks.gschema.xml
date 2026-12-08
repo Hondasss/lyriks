@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.lyriks" path="/org/gnome/shell/extensions/lyriks/">
+    <!-- Recorte, em % do tamanho da janela do Spotify -->
+    <key name="crop-x" type="d"><default>25</default><summary>Recorte: X (%)</summary></key>
+    <key name="crop-y" type="d"><default>35</default><summary>Recorte: Y (%)</summary></key>
+    <key name="crop-width" type="d"><default>50</default><summary>Recorte: largura (%)</summary></key>
+    <key name="crop-height" type="d"><default>12</default><summary>Recorte: altura (%)</summary></key>
+
+    <!-- Exibição -->
+    <key name="scale" type="d"><default>0.6</default><summary>Escala do recorte</summary></key>
+    <key name="position-x" type="d"><default>-1</default><summary>Posição X em px (-1 = centralizado)</summary></key>
+    <key name="position-y" type="d"><default>36</default><summary>Posição Y em px a partir do topo</summary></key>
+    <key name="opacity" type="d"><default>100</default><summary>Opacidade (%)</summary></key>
+
+    <!-- Comportamento -->
+    <key name="draggable" type="b"><default>true</default><summary>Mover o recorte arrastando com o botão direito</summary></key>
+    <key name="fake-minimize" type="b"><default>true</default><summary>Minimizar o Spotify o esconde em vez de minimizar</summary></key>
+    <key name="hide-method" type="s"><default>'opacity'</default><summary>Como esconder o Spotify: opacity ou hide</summary></key>
+  </schema>
+</schemalist>
